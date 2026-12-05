@@ -1,0 +1,19 @@
+<Application xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="RollespilsBilledbibliotek.App">
+  <Application.Styles>
+    <FluentTheme />
+  </Application.Styles>
+  <Application.Resources>
+    <SolidColorBrush x:Key="Canvas">#F1F4F8</SolidColorBrush>
+    <SolidColorBrush x:Key="Surface">#FFFFFF</SolidColorBrush>
+    <SolidColorBrush x:Key="Text">#172740</SolidColorBrush>
+    <SolidColorBrush x:Key="Muted">#4F6079</SolidColorBrush>
+    <SolidColorBrush x:Key="Stroke">#CBD5E1</SolidColorBrush>
+    <SolidColorBrush x:Key="Raised">#EEF2F7</SolidColorBrush>
+    <SolidColorBrush x:Key="Accent">#2059AD</SolidColorBrush>
+    <SolidColorBrush x:Key="OnAccent">#FFFFFF</SolidColorBrush>
+    <SolidColorBrush x:Key="Selected">#D6E6FC</SolidColorBrush>
+    <SolidColorBrush x:Key="PreviewBackground">#202B3A</SolidColorBrush>
+  </Application.Resources>
+</Application>
